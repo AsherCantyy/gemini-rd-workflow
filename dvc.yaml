@@ -1,0 +1,8 @@
+# Example DVC pipeline for hash-locked datasets, calibration logs, and model weights.
+# Running dvc repro generates/updates the immutable dvc.lock file.
+stages:
+  validate_calibration_schema:
+    cmd: python scripts/validate_sdd.py
+    deps:
+      - scripts/validate_sdd.py
+      - docs/sdd/SDD_TEMPLATE.md

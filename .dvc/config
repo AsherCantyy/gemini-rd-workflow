@@ -1,0 +1,5 @@
+# DVC configuration (human-owned remote credentials are never committed here)
+# Configure a local or cloud remote with: dvc remote add -d origin <path-or-url>
+[core]
+autostage = false
+analytics = false

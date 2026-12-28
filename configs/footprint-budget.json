@@ -1,0 +1,7 @@
+{
+  "target": "STM32-generic-placeholder",
+  "flash_max_bytes": 524288,
+  "ram_max_bytes": 131072,
+  "warn_percent": 85.0,
+  "notes": "Placeholder 512 KiB Flash / 128 KiB RAM budget (estimate); override per target STM32 part number."
+}

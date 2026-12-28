@@ -1,0 +1,5 @@
+# Ignore OS and editor metadata inside DVC-tracked directories
+.DS_Store
+Thumbs.db
+__pycache__/
+*.tmp
