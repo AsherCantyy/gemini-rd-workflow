@@ -1,0 +1,13 @@
+schema: '2.0'
+stages:
+  validate_calibration_schema:
+    cmd: python scripts/validate_sdd.py
+    deps:
+    - path: docs/sdd/SDD_TEMPLATE.md
+      hash: md5
+      md5: 92d6dd569b9b0f3752d77bcece32365b
+      size: 1262
+    - path: scripts/validate_sdd.py
+      hash: md5
+      md5: 5863c06ebd5251698970ae848c1d4b65
+      size: 2927
