@@ -32,7 +32,7 @@ jobs:
         if: steps.override.outputs.status != 'OVERRIDE=true'
         uses: DavidAnson/markdownlint-cli2-action@v18
         with:
-          config: .markdownlint-cli2.json
+          config: .markdownlint-cli2.jsonc
       - name: Run Vale doc-slop check
         if: steps.override.outputs.status != 'OVERRIDE=true'
         uses: errata-ai/vale-action@reviewdog
